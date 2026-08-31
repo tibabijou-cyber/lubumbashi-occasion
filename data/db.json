@@ -1,0 +1,21 @@
+{
+  "products": [
+    {
+      "id": "p1",
+      "title": "Téléphone Samsung Galaxy S9 - bon état",
+      "description": "Fonctionne bien, batterie ok, 64GB. Retrait Lubumbashi centre-ville.",
+      "price": 120,
+      "location": "Lubumbashi - Quartier Kampemba",
+      "images": []
+    },
+    {
+      "id": "p2",
+      "title": "Vélo tout-terrain d'occasion",
+      "description": "Vélo robuste, quelques rayures, freins neufs.",
+      "price": 60,
+      "location": "Lubumbashi - Quartier Kenya",
+      "images": []
+    }
+  ],
+  "orders": []
+}
